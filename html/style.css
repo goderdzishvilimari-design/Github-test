@@ -1,0 +1,40 @@
+body{
+background: #1f2632;
+display: flex;
+justify-content: center;
+align-items: center;
+height: 100vh;
+font-family: arial;
+}
+.card{
+background:#313a49;
+padding: 40px;
+border-radius: 15px;
+text-align: center;
+width: 350px;
+color: rgb(255, 255, 255);
+position: relative;}
+
+#advice-id{
+color:#52ffa8;
+letter-spacing: 3px;
+font-size: 12px;
+}
+#advice{
+    margin: 25px 0;
+    font-size: 12px;}
+button{
+    background-color:#52ffa8;
+    border: none;
+width: 60px;
+height: 60px;
+border-radius: 50%;
+font-size: 20px;
+cursor: pointer;
+position: absolute;
+bottom: -30px;
+left: 50%;
+transform: translate(-50%, 0);}
+button:hover{
+box-shadow: 0 0 20px #52ffa8;
+}
